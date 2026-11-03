@@ -42,17 +42,17 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   <summary><strong>SSB Designsystem Figma v0.2.0 (Jul 2026)</summary>
   
   ##### What changed in v0.2.0
-  * Text about whats changed
-  ##### More details
-  * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4770)
+  * Rebased the SSB Designsystem on the Digdir Figma Community file v1.17.0 after breaking changes to the color structure were introduced since v1.14.0, which had originally been selected as our foundation.
+  * This release establishes the foundation for future design system development and versioning.
 
 </details>
 <details>
   <summary><strong>SSB Designsystem Figma v0.1.0 (Jun 2026)</summary>
   
-  ##### What changed in v0.1.0
-  * Text about whats changed
-  ##### More details
-  * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4290)
+  ##### 🎉 Initial release of the SSB Designsystem Figma library
+  * Added SSB design tokens
+  * Added SSB variables and styles
+  * Established the foundation for the SSB Designsystem in Figma
+  * Based on the Figma Community file v1.14.0
 
 </details>
