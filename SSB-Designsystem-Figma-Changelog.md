@@ -9,7 +9,20 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   <summary><strong>SSB Designsystem Figma v0.2.4 (Okt 2026)</summary>
   
   ##### What changed in this version
-  * Text about whats changed
+  * Review and standardize disabled states across components
+  * Make underline on LinkCard behave more like Link
+  * Publish the Select component in Figma with simple list
+  * Visual issues with description and label combination
+  * Create examples in Figma with tag Outline variant
+  * Error summary: Fix styling issues in Figma and code
+  * Suggestion: Chevron wrong way when open in Figma
+  * Simple search: Change left padding in Figma
+  * Figma: Update component descriptions
+  * Icon button: Change icon size in Figma to reflect code
+  * List: Look at left indent in Figma and code
+  * Add text truncation support to Chip in Figma
+  * Adjust padding on Search, TextField and TextArea
+  * Revert the border-radius change for 3 components: Table, Alert, and ErrorSummary
   ##### For more details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5150)
 
