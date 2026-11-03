@@ -23,7 +23,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   * Add text truncation support to Chip in Figma
   * Adjust padding on Search, TextField and TextArea
   * Revert the border-radius change for 3 components: Table, Alert, and ErrorSummary
-  ##### For more details
+  ##### More details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5150)
 
 </details>
@@ -34,7 +34,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   * New component: Fileupload
   * Mismatch Figma vs Code - text-color in hover/active for secondary/tertiary buttons
   * Update icon text color in Toggle Group from text-subtle to text-default
-  ##### For more details
+  ##### More details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5037)
 
 </details>
@@ -43,7 +43,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   
   ##### What changed in v0.2.0
   * Text about whats changed
-  ##### For more details
+  ##### More details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4770)
 
 </details>
@@ -52,7 +52,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   
   ##### What changed in v0.1.0
   * Text about whats changed
-  ##### For more details
+  ##### More details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4290)
 
 </details>
