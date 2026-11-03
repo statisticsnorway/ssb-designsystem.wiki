@@ -11,7 +11,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   ##### What changed in this version
   * Text about whats changed
   ##### For more details
-  * [About these changes at Digdir](https://github.com/digdir/designsystemet/issues/5150)
+  * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5150)
 
 </details>
 <details>
@@ -20,7 +20,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   ##### What changed in this version
   * Text about whats changed
   ##### For more details
-  * [About these changes at Digdir](https://github.com/digdir/designsystemet/issues/5037)
+  * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5037)
 
 </details>
 <details>
@@ -29,7 +29,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   ##### What changed in this version
   * Text about whats changed
   ##### For more details
-  * [About these changes at Digdir](https://github.com/digdir/designsystemet/issues/4770)
+  * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4770)
 
 </details>
 <details>
@@ -38,6 +38,6 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   ##### What changed in this version
   * Text about whats changed
   ##### For more details
-  * [About these changes at Digdir](https://github.com/digdir/designsystemet/issues/4290)
+  * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4290)
 
 </details>
