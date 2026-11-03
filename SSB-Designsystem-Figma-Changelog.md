@@ -8,9 +8,9 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 <details>
   <summary><strong>SSB Designsystem Figma v0.2.4 (Okt 2026)</summary>
   
-  #### Whats changed
-  * Review and standardize disabled states across components
-  #### Read more
+  ##### What changed in this version
+  * Text about whats changed
+  ##### More details
   * [Read more about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5150)
 
 </details>
