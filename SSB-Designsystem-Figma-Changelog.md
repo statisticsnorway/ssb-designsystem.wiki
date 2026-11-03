@@ -31,7 +31,9 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   <summary><strong>SSB Designsystem Figma v0.2.3 (Sep 2026)</summary>
   
   ##### What changed in this version
-  * Text about whats changed
+  * New component: Fileupload
+  * Mismatch Figma vs Code - text-color in hover/active for secondary/tertiary buttons
+  * Update icon text color in Toggle Group from text-subtle to text-default
   ##### For more details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/5037)
 
