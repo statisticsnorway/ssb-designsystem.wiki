@@ -8,7 +8,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 <details>
   <summary><strong>SSB Designsystem Figma v0.2.4 (Okt 2026)</summary>
   
-  ##### What changed in this version
+  ##### What changed in v0.2.4
   * Review and standardize disabled states across components
   * Make underline on LinkCard behave more like Link
   * Publish the Select component in Figma with simple list
@@ -30,7 +30,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 <details>
   <summary><strong>SSB Designsystem Figma v0.2.3 (Sep 2026)</summary>
   
-  ##### What changed in this version
+  ##### What changed in v0.2.3
   * New component: Fileupload
   * Mismatch Figma vs Code - text-color in hover/active for secondary/tertiary buttons
   * Update icon text color in Toggle Group from text-subtle to text-default
@@ -41,7 +41,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 <details>
   <summary><strong>SSB Designsystem Figma v0.2.0 (Jul 2026)</summary>
   
-  ##### What changed in this version
+  ##### What changed in v0.2.0
   * Text about whats changed
   ##### For more details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4770)
@@ -50,7 +50,7 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
 <details>
   <summary><strong>SSB Designsystem Figma v0.1.0 (Jun 2026)</summary>
   
-  ##### What changed in this version
+  ##### What changed in v0.1.0
   * Text about whats changed
   ##### For more details
   * [Read about these changes at Digdir](https://github.com/digdir/designsystemet/issues/4290)
