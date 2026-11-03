@@ -53,6 +53,6 @@ Note: The version number of the Figma file may occasionally jump ahead. This is 
   * Added SSB design tokens
   * Added SSB variables and styles
   * Established the foundation for the SSB Designsystem in Figma
-  * Based on the Figma Community file v1.14.0
+  * Based on the Digdir Figma Community file v1.14.0
 
 </details>
